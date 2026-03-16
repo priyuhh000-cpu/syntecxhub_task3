@@ -1,0 +1,35 @@
+2026-03-16 21:41:31,158 - INFO - Email sent to chawlapriyanka522@gmail.com
+2026-03-16 21:41:36,519 - INFO - Email sent to priyankachawlaiba@gmail.com
+2026-03-16 21:56:10,660 - INFO - Email sent to chawlapriyanka522@gmail.com
+2026-03-16 21:56:16,774 - INFO - Email sent to priyankachawlaiba@gmail.com
+2026-03-16 22:00:20,001 - INFO - Email sent to chawlapriyanka522@gmail.com
+2026-03-16 22:00:25,473 - INFO - Email sent to priyankachawlaiba@gmail.com
+2026-03-16 22:03:25,463 - INFO - Email sent to chawlapriyanka522@gmail.com
+2026-03-16 22:03:30,857 - INFO - Email sent to priyankachawlaiba@gmail.com
+2026-03-16 23:29:17,907 | ERROR | Attempt 1 failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-82a15b44f61sm11311887b3a.7 - gsmtp')
+2026-03-16 23:29:24,993 | ERROR | Attempt 2 failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2aece56cde9sm135221855ad.15 - gsmtp')
+2026-03-16 23:29:32,033 | ERROR | Attempt 3 failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-82a072418e9sm15040753b3a.3 - gsmtp')
+2026-03-16 23:29:37,034 | ERROR | Failed to send email to chawlapriyanka522@gmail.com
+2026-03-16 23:29:41,125 | ERROR | Attempt 1 failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2aece7ed753sm145981775ad.45 - gsmtp')
+2026-03-16 23:29:48,169 | ERROR | Attempt 2 failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2aece83188csm116301215ad.75 - gsmtp')
+2026-03-16 23:29:55,344 | ERROR | Attempt 3 failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-35badb906c6sm271835a91.9 - gsmtp')
+2026-03-16 23:30:00,344 | ERROR | Failed to send email to priyankachawlaiba@gmail.com
+2026-03-16 23:30:02,346 | INFO | Summary: Sent 0/2
+2026-03-16 23:30:19,589 | INFO | Email sent to chawlapriyanka522@gmail.com
+2026-03-16 23:30:26,326 | INFO | Email sent to priyankachawlaiba@gmail.com
+2026-03-16 23:30:28,328 | INFO | Summary: Sent 2/2
+2026-03-16 23:38:28,551 | ERROR | Attempt 1 failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c73eb9966d9sm9536816a12.11 - gsmtp')
+2026-03-16 23:38:35,660 | ERROR | Attempt 2 failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2aece7ee1e3sm122676365ad.44 - gsmtp')
+2026-03-16 23:38:42,826 | ERROR | Attempt 3 failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2aece62c4f9sm119096235ad.38 - gsmtp')
+2026-03-16 23:38:47,827 | ERROR | Failed to send email to chawlapriyanka522@gmail.com
+2026-03-16 23:38:51,937 | ERROR | Attempt 1 failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b05b4ca68csm31258945ad.79 - gsmtp')
+2026-03-16 23:38:59,135 | ERROR | Attempt 2 failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-35bada742absm291562a91.10 - gsmtp')
+2026-03-16 23:39:06,187 | ERROR | Attempt 3 failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-c73fc1774dfsm5870314a12.1 - gsmtp')
+2026-03-16 23:39:11,188 | ERROR | Failed to send email to priyankachawlaiba@gmail.com
+2026-03-16 23:39:13,192 | INFO | Summary: Sent 0/2
+2026-03-16 23:39:19,106 | INFO | Email sent to chawlapriyanka522@gmail.com
+2026-03-16 23:39:24,644 | INFO | Email sent to priyankachawlaiba@gmail.com
+2026-03-16 23:39:26,646 | INFO | Summary: Sent 2/2
+2026-03-16 23:41:06,973 | INFO | Email sent to chawlapriyanka522@gmail.com
+2026-03-16 23:41:12,663 | INFO | Email sent to priyankachawlaiba@gmail.com
+2026-03-16 23:41:14,664 | INFO | Summary: Sent 2/2
